@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+# Generated data artifacts (regenerate via scripts/prepare_data.py)
+data/csv_data/
+data/encoded_data/
+
+# Trained model weights and checkpoints
+models/
+
+.ipynb_checkpoints/
